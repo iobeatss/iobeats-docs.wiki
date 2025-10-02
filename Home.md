@@ -6,13 +6,13 @@ This wiki centralizes all official documentation related to the **IO Beats ecosy
 ---
 
 ## 📑 Sections
-- [Whitepaper](./Whitepaper)
-- [Pitch Deck](./Pitch-Deck)
-- [Tokenomics](./Tokenomics)
-- [Treasury & Vesting](./Treasury)
-- [Governance](./Governance)
-- [Audits](./Audits)
-- [Marketing & Partnerships](./Marketing)
+- [📄 Whitepaper](./Whitepaper)
+- [📊 Pitch Deck](./Pitch-Deck)
+- [💠 Tokenomics](./Tokenomics)
+- [💎 Treasury & Vesting](./Treasury-&-Vesting)
+- [🗳️ Governance](./Governance)
+- [🔍 Audits](./Audits)
+- [📢 Marketing & Partnerships](./Marketing-&-Partnerships)
 
 ---
 
