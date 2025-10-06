@@ -15,7 +15,7 @@ Official iO Beats documentation repository.
 Here you will find the core documents of the $IOB ecosystem:  
 Whitepaper, Pitch Deck, Governance Plan, and Token Distribution.  
 
-# 📘 IO Beats — Documentation Wiki
+# 📘 IO Beats — Documentation
 
 Welcome to the **IO Beats Docs Wiki**!  
 This wiki centralizes all official documentation related to the **IO Beats ecosystem**, including tokenomics, governance, treasury, audits, and marketing decks.
